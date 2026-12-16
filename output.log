@@ -1,0 +1,5 @@
+[EL Info]: 2026-04-04 16:27:00.362--ServerSession(341796579)--EclipseLink, version: Eclipse Persistence Services - 2.7.16.v20250613-47773a333b
+[EL Info]: connection: 2026-04-04 16:27:00.458--Not able to detect platform for vendor name [SQLite[3.51.2, 3]]. Defaulting to [org.eclipse.persistence.platform.database.DatabasePlatform]. The database dialect used may not match with the database you are using. Please explicitly provide a platform using property "eclipselink.target-database".
+[EL Warning]: sql: 2026-04-04 16:27:00.608--ServerSession(341796579)--java.sql.SQLException: Error parsing date
+[EL Warning]: sql: 2026-04-04 16:27:00.665--ServerSession(341796579)--java.sql.SQLException: Error parsing date
+[EL Warning]: sql: 2026-04-04 16:27:00.668--ServerSession(341796579)--java.sql.SQLException: Error parsing date
